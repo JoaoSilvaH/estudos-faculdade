@@ -22,10 +22,7 @@ pont1 = &var1;
 
 
 
-
-
-
-
+cout<<"Quanto de dinheiro vc tem: "<<*pont1<<endl;
 
 
 
