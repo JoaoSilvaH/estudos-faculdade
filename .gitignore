@@ -1,0 +1,11 @@
+### Windows Executable ###
+*.exe
+
+
+### Compiler objects files ###
+*.o
+
+
+### Directories ###
+
+.vscode/
