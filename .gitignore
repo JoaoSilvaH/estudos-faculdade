@@ -9,3 +9,8 @@
 ### Directories ###
 
 .vscode/
+
+
+### Linux executables ###
+
+*.out
